@@ -21,7 +21,6 @@
 
 ### 📌 Featured Projects
 
-- **[`fast-env`](https://github.com/mjisoton/fast-env)** — An ultra-fast compiled `.env` loader for PHP featuring built-in auto-invalidation to maximize application startup performance.
 - **[`matomo-bypass-adblock`](https://github.com/mjisoton/matomo-bypass-adblock)** — A privacy-conscious solution to ensure consent-based Matomo analytics remain functional without being interrupted by adblockers.
 - **[`StockAppScript`](https://github.com/mjisoton/StockAppScript)** — A custom Google Apps Script function that fetches real-time stock prices via the Finnhub API, serving as a reliable replacement for `GOOGLEFINANCE()`.
 
