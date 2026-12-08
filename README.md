@@ -24,11 +24,3 @@
 - **[`matomo-bypass-adblock`](https://github.com/mjisoton/matomo-bypass-adblock)** — A privacy-conscious solution to ensure consent-based Matomo analytics remain functional without being interrupted by adblockers.
 - **[`StockAppScript`](https://github.com/mjisoton/StockAppScript)** — A custom Google Apps Script function that fetches real-time stock prices via the Finnhub API, serving as a reliable replacement for `GOOGLEFINANCE()`.
 
----
-
-### 📊 GitHub Activity
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=mjisoton&show_icons=true&theme=transparent&hide_border=true&title_color=2f81f7&icon_color=2f81f7&text_color=7d8590" alt="mjisoton's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mjisoton&layout=compact&theme=transparent&hide_border=true&title_color=2f81f7&text_color=7d8590" alt="Top Languages" height="165" />
-</p>
