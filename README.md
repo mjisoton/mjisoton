@@ -21,6 +21,6 @@
 
 ### 📌 Featured Projects
 
-- **[`matomo-bypass-adblock`](https://github.com/mjisoton/matomo-bypass-adblock)** — A privacy-conscious solution to ensure consent-based Matomo analytics remain functional without being interrupted by adblockers.
-- **[`StockAppScript`](https://github.com/mjisoton/StockAppScript)** — A custom Google Apps Script function that fetches real-time stock prices via the Finnhub API, serving as a reliable replacement for `GOOGLEFINANCE()`.
-
+- **[`matomo-bypass-adblock`](https://github.com/mjisoton/matomo-bypass-adblock)** — Keeps self-hosted Matomo from matching generic adblocker rules, with Apache and Nginx examples that stay consent-friendly.
+- **[`komga-lite`](https://github.com/mjisoton/komga-lite)** — A simple, lightweight front-end for a Komga instance, supporting comics only (no EPUB or PDF).
+- **[`AgenciaNet-Digital/mailcow-auto-discard`](https://github.com/AgenciaNet-Digital/mailcow-auto-discard)** — Discards mail to external recipients that keep bouncing as non-existent, protecting a mailcow server's sending reputation.
