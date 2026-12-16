@@ -23,4 +23,4 @@
 
 - **[`matomo-bypass-adblock`](https://github.com/mjisoton/matomo-bypass-adblock)** — Keeps self-hosted Matomo from matching generic adblocker rules, with Apache and Nginx examples that stay consent-friendly.
 - **[`komga-lite`](https://github.com/mjisoton/komga-lite)** — A simple, lightweight front-end for a Komga instance, supporting comics only (no EPUB or PDF).
-- **[`AgenciaNet-Digital/mailcow-auto-discard`](https://github.com/AgenciaNet-Digital/mailcow-auto-discard)** — Discards mail to external recipients that keep bouncing as non-existent, protecting a mailcow server's sending reputation.
+- **[`AgenciaNet-Digital/mailcow-gatekeeper`](https://github.com/AgenciaNet-Digital/mailcow-gatekeeper)** — Discards mail to external recipients that keep bouncing as non-existent, protecting a mailcow server's sending reputation.
